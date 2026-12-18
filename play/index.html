@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Narabo - Hidden Order Puzzle</title>
+<meta name="description" content="Guess the hidden order of glowing bottles. A calm logic puzzle, free on iPhone and Android.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Narabo - Hidden Order Puzzle">
+<meta property="og:description" content="Guess the hidden order of glowing bottles. A calm logic puzzle, free on iPhone and Android.">
+<meta property="og:url" content="https://npapps-studio.github.io/narabo/play/">
+<meta property="og:image" content="https://npapps-studio.github.io/narabo/play/cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="628">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://npapps-studio.github.io/narabo/play/cover.jpg">
+<link rel="icon" href="icon.png">
+<script>
+(function () {
+  var APP_STORE = "https://apps.apple.com/app/id6847980065";
+  var GOOGLE_PLAY = "https://play.google.com/store/apps/details?id=com.npapps.hiddenorder";
+  var ua = navigator.userAgent || "";
+  // iPadOS 13+ reports itself as a Mac; touch support tells it apart.
+  var isIOS = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var isAndroid = /Android/i.test(ua);
+  if (isIOS) location.replace(APP_STORE);
+  else if (isAndroid) location.replace(GOOGLE_PLAY);
+})();
+</script>
+<style>
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;padding:32px 20px;
+font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#EAF2FF;text-align:center;
+background:radial-gradient(70% 70% at 50% 30%,#0f4252 0%,#072631 45%,#03101a 100%)}
+img.cover{width:100%;max-width:760px;border-radius:18px;box-shadow:0 0 0 2px rgba(56,230,255,.45),0 20px 60px rgba(0,0,0,.5)}
+h1{font-size:28px;font-weight:800}
+p{opacity:.8;font-size:17px}
+.btns{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+a.btn{display:inline-block;min-width:220px;padding:15px 26px;border-radius:14px;font-weight:700;font-size:17px;text-decoration:none;
+color:#03101a;background:#38e6ff;box-shadow:0 5px 0 #1a8fa3}
+a.btn.play{background:#ff4fa8;color:#fff;box-shadow:0 5px 0 #a82a6b}
+footer{font-size:13px;opacity:.6}
+footer a{color:inherit}
+</style>
+</head>
+<body>
+<img class="cover" src="cover.jpg" alt="Narabo - Guess the hidden order">
+<div>
+<h1>Narabo - Hidden Order Puzzle</h1>
+<p>Guess the hidden order. Free on iPhone, iPad and Android.</p>
+</div>
+<div class="btns">
+<a class="btn" href="https://apps.apple.com/app/id6847980065">Download on the App Store</a>
+<a class="btn play" href="https://play.google.com/store/apps/details?id=com.npapps.hiddenorder">Get it on Google Play</a>
+</div>
+<footer>By NPApps · <a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a></footer>
+</body>
+</html>
